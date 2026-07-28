@@ -1,3 +1,6 @@
+28.07.2026 - nAc v0.6.4
+- Improved compatibility with Wacom and XP-Pen pen tablets.
+
 15.12.2025 - nAc v0.6.3
 - Improved how nAc detects held modifier keys that trigger alternative control options.
 - Refined the interaction between the “no click” cursor controller and standard mouse input to ensure better behavior when users click with a regular mouse while simultaneously using the nOb.
