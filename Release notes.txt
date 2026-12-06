@@ -1,3 +1,8 @@
+06.12.2026 - nAc v0.6.5
+- Notched scrolling (Windows) - Added notched scrolling to the scroll wheel controller options. It makes nAc scroll in full wheel notches, like a real mouse wheel, instead of fine fractional steps. Useful for applications and audio plugins that ignore fine scrolling or misbehave with it. Off by default.
+- Mac: fixed a processor core being maxed out after your nOb was unplugged. nAc now properly detects the disconnected device and waits for it normally again. 
+- Minor internal optimizations.
+
 28.07.2026 - nAc v0.6.4
 - Improved compatibility with Wacom and XP-Pen pen tablets.
 
